@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>USA FOR ANYTHING — Welcome</title>
+<meta name="description" content="Welcome to USA FOR ANYTHING. Please verify to continue." />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<link rel="stylesheet" href="assets/css/dark-mode.css" />
+<script defer src="assets/js/main.js"></script>
+<style>
+body {
+  background: url('assets/img/image1.png') no-repeat center center fixed;
+  background-size: cover;
+}
+@media (max-width: 768px) {
+  body {
+    background-image: url('assets/img/image.png');
+  }
+}
+.site-header {
+  backdrop-filter: none;
+}
+#verification-modal {
+  color: white;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+}
+@keyframes auto-click {
+  0% { transform: scale(1); }
+  15% { transform: scale(1.03); }
+  30% { transform: scale(1); }
+  45% { transform: scale(1.03); }
+  60% { transform: scale(1); }
+  75% { transform: scale(1.03); }
+  85% { transform: scale(1); }
+  95% { transform: scale(0.9); }
+  100% { transform: scale(1); }
+}
+#verify-btn-1 {
+  animation: auto-click 1.5s linear forwards;
+  background-color: #16a34a;
+  border-color: #16a34a;
+}
+#verification-modal .spinner {
+  border-top-color: #16a34a;
+  width: 40px;
+  height: 40px;
+  border-width: 4px;
+}
+.checkmark {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #16a34a;
+  color: white;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  animation: pop 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+@keyframes pop { from { transform: scale(0); } to { transform: scale(1); } }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "USA FOR ANYTHING", "url": "https://example.com/", "potentialAction": {"@type": "SearchAction", "target": "https://example.com/search?q={query}", "query-input": "required name=query"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "USA FOR ANYTHING", "url": "https://example.com/", "logo": "https://example.com/assets/img/favicon.svg", "sameAs": []}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" role="banner">
+  <div class="container nav-wrap">
+    <a href="index.html" class="brand">
+      <img src="assets/img/logo.svg" alt="USA FOR ANYTHING logo" class="logo" style="width:40px;height:auto;" />
+      <span class="brand-name">USA FOR ANYTHING</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav" role="navigation" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pages/sustainable-living.html">Sustainable Living</a></li>
+        <li><a href="pages/eco-travel.html">Eco Travel</a></li>
+        <li><a href="pages/renewables.html">Renewables</a></li>
+        <li class="more">
+          <button class="more-btn" aria-haspopup="true" aria-expanded="false">More</button>
+          <ul class="dropdown">
+            <li><a href="pages/recycling.html">Recycling Guide</a></li>
+            <li><a href="pages/green-cities.html">Green Cities</a></li>
+            <li><a href="pages/conservation.html">Wildlife Conservation</a></li>
+            <li><a href="pages/events.html">Events</a></li>
+            <li><a href="pages/grants.html">Grants & Programs</a></li>
+            <li><a href="pages/about.html">About</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+            <li><a href="pages/privacy.html">Privacy</a></li>
+            <li><a href="pages/terms.html">Terms</a></li>
+            <li><a href="pages/disclaimer.html">Disclaimer</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+
+<section class="hero">
+  <div class="container wrap">
+    <div>
+      <span class="badge">America · Sustainability · Nature</span>
+      <h1 class="title">Start 2026 in Sustainable America.</h1>
+      <p>New Year, new adventures. Discover eco-friendly destinations, green cities, and sustainable travel tips for a responsible American adventure.</p>
+      <div class="cta">
+        <a class="btn" href="pages/sustainable-living.html">Top Cities</a>
+        <a class="btn secondary" href="pages/eco-travel.html">Nature & Outdoors</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="cover">
+        <img src="assets/img/america-landscape.jpg" alt="Scenic green landscape in America" style="width:100%;height:auto;border-radius:6px;" />
+      </div>
+      <div class="pad">
+        <h3>What’s inside</h3>
+        <p>City guides, travel itineraries, hidden gems, and cultural tips. Start planning your trip today.</p>
+        <div class="toc" data-toc></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="kicker" id="explore-key-guides">Explore Top Destinations</h2>
+    <div class="grid cols-3">
+      <article class="card">
+        <div class="cover">
+          <img src="assets/img/Eco home and sustainable lifestyle.jpg" alt="Cityscape in America" style="width:100%;height:auto;border-radius:6px;" />
+        </div>
+        <div class="pad">
+          <h3 id="sustainable-living">City Guides</h3>
+          <p>Explore the best urban destinations including New York, San Francisco, Austin, and Seattle.</p>
+          <p><a href="pages/sustainable-living.html">Open →</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="cover">
+          <img src="assets/img/Traveler exploring nature responsibly.jpg" alt="Scenic nature in America" style="width:100%;height:auto;border-radius:6px;" />
+        </div>
+        <div class="pad">
+          <h3 id="eco-travel">Nature & Landscapes</h3>
+          <p>Discover Yellowstone, the Rockies, and the Grand Canyon.</p>
+          <p><a href="pages/eco-travel.html">Open →</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="cover">
+          <img src="assets/img/Eco home and sustainable lifestyle.jpg" alt="Historic American landmarks" style="width:100%;height:auto;border-radius:6px;" />
+        </div>
+        <div class="pad">
+          <h3 id="renewables">Culture & History</h3>
+          <p>Visit historic monuments, Smithsonian museums, and cultural landmarks.</p>
+          <p><a href="pages/renewables.html">Open →</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="kicker" id="popular-itineraries">Popular Itineraries</h2>
+    <div class="grid cols-2">
+      <article class="card">
+        <div class="pad">
+          <h3>Classic West Coast (10 Days)</h3>
+          <p>A classic route from San Francisco to Los Angeles, covering Highway 1, Big Sur, and Yosemite.</p>
+          <p><a href="#" class="btn">Book Now</a> <a href="#" style="margin-left:10px;">See Route →</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pad">
+          <h3>New England Fall (1 Week)</h3>
+          <p>Explore Boston, Acadia National Park, and the Maine coast for a maritime adventure.</p>
+          <p><a href="#" class="btn">Book Now</a> <a href="#" style="margin-left:10px;">See Route →</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="kicker">2026 Travel Trends</h2>
+    <div class="grid cols-3">
+      <article class="card">
+        <div class="pad">
+          <h3>Expanded Rail & EV</h3>
+          <p>New rail connections and EV charging networks launching in 2026 make eco-travel easier than ever.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pad">
+          <h3>Sustainable Staycations</h3>
+          <p>A growing trend for 2026: discovering hidden gems in your local region to reduce travel miles.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pad">
+          <h3>Green City Events</h3>
+          <p>Check out special events in cities competing for sustainable city awards this year.</p>
+          <p><a href="pages/green-capital-events.html">View Events →</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="kicker">Seasonal Highlights</h2>
+    <div class="grid cols-3">
+      <article class="card">
+        <div class="pad">
+          <h3>Spring: Cherry Blossoms</h3>
+          <p>Visit Washington D.C. to see the Tidal Basin come alive with pink cherry blossoms in late March.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pad">
+          <h3>Summer: Coastal Escapes</h3>
+          <p>Enjoy the beaches of the Outer Banks or the rugged Oregon coast. Perfect for sustainable stays.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pad">
+          <h3>Winter: New Year's Eve</h3>
+          <p>Ring in 2026 with American traditions. Enjoy the ball drop, winter sports in the Rockies, and vibrant city celebrations.</p>
+          <p><a href="pages/sustainable-resolutions.html">Read Resolutions →</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="kicker">Culinary Adventures</h2>
+    <div class="grid cols-3">
+      <article class="card">
+        <div class="pad">
+          <h3>Farm-to-Table</h3>
+          <p>Experience the freshest ingredients with sustainable dining in Vermont and California's wine country.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pad">
+          <h3>Southern Comfort</h3>
+          <p>Taste the history of the South with a focus on heritage crops and traditional cooking methods.</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pad">
+          <h3>Pacific Seafood</h3>
+          <p>Savor responsibly caught seafood along the coasts of Washington, Oregon, and Alaska.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="kicker">Testimonials</h2>
+    <div class="grid cols-3">
+      <article class="card">
+        <div class="pad">
+          <p>"The guide to sustainable cities was a game-changer for our trip to Austin. Highly recommended!"</p>
+          <p><strong>— Sarah J., California</strong></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pad">
+          <p>"I never knew about the bottle bill states until I read the eco-tips here. Great info."</p>
+          <p><strong>— Mike T., Florida</strong></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="pad">
+          <p>"Planning our national park tour was so much easier with the seasonal advice provided."</p>
+          <p><strong>— Emily R., New York</strong></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="kicker">Eco-Tip</h2>
+    <div class="callout">
+      <h3>"Bottle Bill" States</h3>
+      <p>Ten states, including California, New York, and Michigan, have container deposit laws. You can return bottles and cans for a 5-10¢ refund, helping keep these destinations clean.</p>
+      <p><a href="pages/recycling.html#bottle-bills">Learn more about recycling →</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="kicker">Travel Fact</h2>
+    <div class="callout">
+      <h3>The Great Outdoors</h3>
+      <p>The U.S. National Park Service manages over 84 million acres of protected lands. Yellowstone was the first national park in the world.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-grid">
+    <section>
+      <h3>About USA FOR ANYTHING</h3>
+      <p>Your guide to sustainable tourism and green living in America for 2026. Explore responsibly.</p>
+    </section>
+    <section>
+      <h3>Quick Links</h3>
+      <ul class="plain">
+        <li><a href="pages/sustainable-living.html">City Guides</a></li>
+        <li><a href="pages/eco-travel.html">Nature & Landscapes</a></li>
+        <li><a href="pages/renewables.html">Culture & History</a></li>
+        <li><a href="pages/privacy.html">Privacy</a></li>
+        <li><a href="pages/terms.html">Terms</a></li>
+        <li><a href="pages/disclaimer.html">Disclaimer</a></li>
+        <li><a href="sitemap.xml">Sitemap</a></li>
+        <li><a href="robots.txt">Robots.txt</a></li>
+      </ul>
+    </section>
+    <section>
+      <h3>Newsletter</h3>
+      <form class="newsletter">
+        <label class="sr-only" for="news">Email</label>
+        <input id="news" type="email" placeholder="Your email" required />
+        <button type="submit">Subscribe</button>
+        <p class="form-note">Demo — add backend to collect data.</p>
+      </form>
+      <a href="pages/contact.html" class="btn secondary" style="margin-top:16px;width:100%;justify-content:center">Contact Us</a>
+    </section>
+  </div>
+  <div class="container copy"><p>© 2026 USA FOR ANYTHING.</p></div>
+</footer>
+<button class="to-top" aria-label="Back to top">↑</button>
+<dialog id="verification-modal" class="modal-dialog">
+  <div id="modal-content">
+    <h2>Unlock the Future of American Travel</h2>
+    <p>Prepare for a journey through sustainable landscapes and future cities. Verify now to unlock your guide to the next era of travel.</p>
+    <div style="display:flex; gap:10px; justify-content:center; margin-top:20px;">
+      <button id="verify-btn-1" class="btn">Verify</button>
+      <button id="verify-btn-2" class="btn secondary">Enter</button>
+    </div>
+  </div>
+  <div id="modal-loading" style="display:none; flex-direction:column; align-items:center; justify-content:center; min-height:150px;">
+    <div class="spinner"></div>
+    <p>Verifying...</p>
+  </div>
+  <div id="modal-verified" style="display:none; flex-direction:column; align-items:center; justify-content:center; min-height:150px;">
+    <div class="checkmark">✓</div>
+    <p>Verified!</p>
+  </div>
+</dialog>
+</body>
+</html>
